@@ -1,0 +1,1 @@
+Is this an [exact cover](https://en.wikipedia.org/wiki/Exact_cover) problem?
