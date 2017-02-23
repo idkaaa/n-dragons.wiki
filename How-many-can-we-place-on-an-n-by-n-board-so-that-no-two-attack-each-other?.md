@@ -1,5 +1,3 @@
-# How many can we place on an n-by-n board so that no two attack each other?
-
 This seems like the basic n-queens problem, except there are two types of queens now. The Dragon King and Dragon Horse (TODO: add links to info about each piece)
 
 ### Let's answer some questions first:
